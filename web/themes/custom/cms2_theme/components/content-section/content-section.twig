@@ -1,0 +1,23 @@
+<section class="content-section{% if reverse %} content-section--reverse{% endif %}">
+  <div class="content-section__inner">
+    <div class="content-section__text">
+      {% if heading %}
+        <h2 class="content-section__heading">{{ heading }}</h2>
+      {% endif %}
+      {% if subheading %}
+        <p class="content-section__subheading">{{ subheading }}</p>
+      {% endif %}
+      {% if body %}
+        <div class="content-section__body">{{ body }}</div>
+      {% endif %}
+      {% if button_text %}
+        <a href="{{ button_url|default('#') }}" class="content-section__button">{{ button_text }}</a>
+      {% endif %}
+    </div>
+    {% if image_url %}
+      <div class="content-section__image">
+        <img src="{{ image_url }}" alt="{{ image_alt|default('Content image') }}" />
+      </div>
+    {% endif %}
+  </div>
+</section>

@@ -1,0 +1,13 @@
+<section class="cta-banner"{% if background_color %} style="background-color: {{ background_color }};"{% endif %}>
+  <div class="cta-banner__content">
+    {% if heading %}
+      <h2 class="cta-banner__heading"{% if text_color %} style="color: {{ text_color }};"{% endif %}>{{ heading }}</h2>
+    {% endif %}
+    {% if description %}
+      <p class="cta-banner__description"{% if text_color %} style="color: {{ text_color }};"{% endif %}>{{ description }}</p>
+    {% endif %}
+    {% if button_text %}
+      <a href="{{ button_url|default('#') }}" class="cta-banner__button">{{ button_text }}</a>
+    {% endif %}
+  </div>
+</section>

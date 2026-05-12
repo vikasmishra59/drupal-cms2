@@ -1,0 +1,10 @@
+
+hero-banner:
+  version: 1.x
+  css:
+    theme:
+      components/hero/hero.css: {}
+      components/feature-card/feature-card.css: {}
+      components/content-section/content-section.css: {}
+      components/stats-row/stats-row.css: {}
+      components/cta-banner/cta-banner.css: {}

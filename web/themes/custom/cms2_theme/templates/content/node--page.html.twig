@@ -1,0 +1,33 @@
+<article class="page-wrapper">
+
+  <h1 class="page-title">{{ label }}</h1>
+
+  {% if content.field_page_sections %}
+    <section class="content-section">
+
+      <h2 class="section-heading page-sections-heading">
+        Page Sections
+      </h2>
+
+      <div class="section-content">
+        {{ content.field_page_sections }}
+      </div>
+
+    </section>
+  {% endif %}
+
+  {% if node.field_reference|length > 0 %}
+    <section class="content-section featured-section">
+
+      <h2 class="section-heading featured-heading">
+        Component Sections
+      </h2>
+
+      <div class="section-content">
+        {{ content.field_reference }}
+      </div>
+
+    </section>
+  {% endif %}
+
+</article>

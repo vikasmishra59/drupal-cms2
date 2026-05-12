@@ -1,0 +1,22 @@
+name: CMS2 Theme
+type: theme
+description: Custom CMS 2.0 theme
+core_version_requirement: ^11
+base theme: mercury
+package: Custom
+
+libraries:
+  - cms2_theme/hero-banner
+  
+component-libraries:
+  components:
+    paths:
+      - components
+
+regions:
+  header: Header
+  primary_menu: Primary Menu
+  breadcrumb: Breadcrumb
+  content: Content
+  sidebar: Sidebar
+  footer: Footer

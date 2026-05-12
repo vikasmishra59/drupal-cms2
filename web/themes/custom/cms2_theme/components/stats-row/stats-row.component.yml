@@ -1,0 +1,31 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+
+name: Stats row
+status: experimental
+description: A row of statistic items for quick metrics and impact
+category: Content
+
+variants:
+  default:
+    title: Default
+    description: Standard stats row
+
+props:
+  type: object
+  properties:
+    stats:
+      type: array
+      title: Statistics
+      items:
+        type: object
+        properties:
+          value:
+            type: string
+            title: Value
+          label:
+            type: string
+            title: Label
+          detail:
+            type: string
+            title: Detail
+

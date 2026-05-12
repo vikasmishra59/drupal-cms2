@@ -1,0 +1,24 @@
+<section class="feature-cards">
+  <div class="feature-cards__grid">
+    {% for item in items %}
+      <article class="feature-card"{% if item.accent_color %} style="border-color: {{ item.accent_color }};"{% endif %}>
+        {% if item.icon_url %}
+          <div class="feature-card__icon">
+            <img src="{{ item.icon_url }}" alt="" />
+          </div>
+        {% endif %}
+        {% if item.title %}
+          <h2 class="feature-card__title">{{ item.title }}</h2>
+        {% endif %}
+        {% if item.description %}
+          <p class="feature-card__description">{{ item.description }}</p>
+        {% endif %}
+        {% if item.button_text %}
+          <a href="{{ item.button_url|default('#') }}" class="feature-card__link"{% if item.accent_color %} style="color: {{ item.accent_color }}; border-color: {{ item.accent_color }};"{% endif %}>
+            {{ item.button_text }}
+          </a>
+        {% endif %}
+      </article>
+    {% endfor %}
+  </div>
+</section>

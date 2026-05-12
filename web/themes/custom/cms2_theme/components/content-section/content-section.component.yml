@@ -1,0 +1,41 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+
+name: Content section
+status: experimental
+description: A split content section with text and an optional image
+category: Layout
+
+variants:
+  default:
+    title: Default
+    description: Standard content section with image and text
+
+props:
+  type: object
+  properties:
+    heading:
+      type: string
+      title: Heading
+    subheading:
+      type: string
+      title: Subheading
+    body:
+      type: string
+      title: Body text
+    button_text:
+      type: string
+      title: Button text
+    button_url:
+      type: string
+      title: Button URL
+    image_url:
+      type: string
+      title: Image URL
+    image_alt:
+      type: string
+      title: Image alt text
+    reverse:
+      type: boolean
+      title: Reverse layout
+      description: Place image on the left and text on the right
+      default: false

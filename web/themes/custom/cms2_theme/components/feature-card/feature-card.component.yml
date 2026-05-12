@@ -1,0 +1,41 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+
+name: Feature cards
+status: experimental
+description: A set of cards for services, links, or featured content
+category: Content
+
+variants:
+  default:
+    title: Default
+    description: Standard feature card layout
+
+props:
+  type: object
+  properties:
+    items:
+      type: array
+      title: Cards
+      description: List of feature cards
+      items:
+        type: object
+        properties:
+          title:
+            type: string
+            title: Card title
+          description:
+            type: string
+            title: Card description
+          button_text:
+            type: string
+            title: Button text
+          button_url:
+            type: string
+            title: Button URL
+          icon_url:
+            type: string
+            title: Icon URL
+          accent_color:
+            type: string
+            title: Accent color
+

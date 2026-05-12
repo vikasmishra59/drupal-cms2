@@ -1,0 +1,17 @@
+<section class="stats-row">
+  <div class="stats-row__grid">
+    {% for stat in stats %}
+      <div class="stats-card">
+        {% if stat.value %}
+          <div class="stats-card__value">{{ stat.value }}</div>
+        {% endif %}
+        {% if stat.label %}
+          <div class="stats-card__label">{{ stat.label }}</div>
+        {% endif %}
+        {% if stat.detail %}
+          <div class="stats-card__detail">{{ stat.detail }}</div>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</section>

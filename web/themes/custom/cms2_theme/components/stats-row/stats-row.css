@@ -1,0 +1,34 @@
+.stats-row {
+  padding: 60px 0;
+}
+
+.stats-row__grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+}
+
+.stats-card {
+  background: #f7fbfc;
+  border-radius: 24px;
+  padding: 28px;
+  text-align: center;
+}
+
+.stats-card__value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: #0f232f;
+}
+
+.stats-card__label {
+  font-size: 1rem;
+  color: #0f5464;
+  margin-bottom: 0.75rem;
+}
+
+.stats-card__detail {
+  color: #5f737d;
+  line-height: 1.7;
+}
